@@ -1,2 +1,2 @@
-# game
+# godot
 gun vs zombie
